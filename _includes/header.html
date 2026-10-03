@@ -5,7 +5,7 @@
       <div class="col-lg-12">
         {% if site.header.img %}
           <div class="header-img img-responsive">
-            <img src= "{{ site.header.prof_img }}" alt="profile-pic" />
+            <img src="{{ site.header.prof_img | relative_url }}" alt="profile-pic" />
           </div>
         {% endif %}
         <div class="intro-text">

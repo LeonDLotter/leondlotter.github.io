@@ -1,0 +1,5 @@
+{% comment %}
+  Link badge (Font Awesome icon + text), styled like a shields.io "flat-square" badge (see .pub-badge in css/custom.css).
+  Link target: doc= (file name in /doc/), doi= (DOI), or href= (full URL).
+  Usage: {% include badge.html href="https://..." icon="fa-brands fa-github" label="GitHub" %}
+{% endcomment %}{% if include.doc %}{% assign badge_url = include.doc | prepend: '/doc/' | relative_url %}{% elsif include.doi %}{% assign badge_url = include.doi | prepend: 'https://doi.org/' %}{% else %}{% assign badge_url = include.href %}{% endif %}<a class="pub-badge" href="{{ badge_url }}"><i class="{{ include.icon }}" aria-hidden="true"></i>{{ include.label }}</a>

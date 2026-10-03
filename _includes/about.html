@@ -11,7 +11,7 @@
     <div class="row">
 
       <div class="col-lg-4 col-lg-offset-2">
-        <img class="img-responsive" src="img/fig_about.jpeg" style="width:350px; margin:auto; border:solid 3px white"/>
+        <img class="img-responsive" src="{{ '/img/fig_about.jpeg' | relative_url }}" style="width:350px; margin:auto; border:solid 3px white"/>
         <p class="small" style="margin-top:5px; text-align:center">Portrait @ <a class="about" href="http://nikolausbrade.de/">Nikolaus Brade</a>
         </p>
       </div>
@@ -34,7 +34,7 @@
       </div>
 
       <div class="col-lg-8 col-lg-offset-2 text-center">
-        <a href="doc/CV.pdf" class="btn btn-lg btn-outline">
+        <a href="{{ '/doc/CV.pdf' | relative_url }}" class="btn btn-lg btn-outline">
           <i class="fa fa-download"></i> CV
         </a>
       </div>

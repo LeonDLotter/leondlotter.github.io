@@ -1,5 +1,6 @@
 <!-- Portfolio Modals -->
-{% for post in site.posts %}
+{% assign software = site.software | sort: 'date' | reverse %}
+{% for post in software %}
 <div class="portfolio-modal modal fade" id="portfolioModal-{{ post.modal-id }}" tabindex="-1" role="dialog"
   aria-hidden="true">
   <div class="modal-content">
@@ -15,7 +16,7 @@
           <div class="modal-body">
             <h2>{{ post.title }}</h2>
             <div class="hrc"><span class="fa-solid fa-brain"></span></div>
-            <img src="img/portfolio/{{ post.img }}" class="img-responsive img-centered img-head" alt="{{ post.alt }}">
+            <img src="{{ post.img | prepend: '/img/portfolio/' | relative_url }}" class="img-responsive img-centered img-head" alt="{{ post.alt }}">
             {% if post.description %}
             <p>{{ post.description }}</p>
             {% endif %}

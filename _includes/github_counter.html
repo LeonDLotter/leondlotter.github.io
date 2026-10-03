@@ -1,0 +1,5 @@
+{% comment %}
+  GitHub fork/star counter (shields.io). Hidden and not loaded until the visitor agrees in the banner
+  at the bottom of the page (_includes/live_badges_banner.html, js/freelancer.js).
+  Usage: {% include github_counter.html repo="LeonDLotter/NiSpace" type="stars" %}  (type: forks or stars)
+{% endcomment %}{% if include.type == "forks" %}{% assign gh_label = "Fork" %}{% assign gh_path = "network" %}{% else %}{% assign gh_label = "Star" %}{% assign gh_path = "stargazers" %}{% endif %}<a class="live-github" href="https://github.com/{{ include.repo }}/{{ gh_path }}/" hidden><img data-src="https://img.shields.io/github/{{ include.type }}/{{ include.repo }}.svg?style=social&amp;label={{ gh_label }}&amp;maxAge=2592000#badge" alt="GitHub {{ include.type }}"></a>

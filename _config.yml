@@ -2,7 +2,8 @@
 title-small: Leon D. Lotter | MD
 title-big: Leon D. Lotter
 email: leondlotter@gmail.com
-url: https://github.com/jeromelachaud/freelancer-theme
+url: https://leondlotter.de
+baseurl: ""
 description: "Leon Lotter's personal research website."
 keywords: "Leon Lotter, Leon D. Lotter, physician scientist, neuroscience, neuroimaging, single-cell transcriptomics, brain atlas, NiSpace, development, psychiatry, INM-7, Forschungszentrum Jülich, Research Centre Jülich, Max Planck School of Cognition"
 skills: "Physician Scientist in Integrative Neuroimaging & Psychiatry"
@@ -10,21 +11,9 @@ meta_author: Lotter Leon D.
 
 # Google webmaster tools
 #google_verify: 
-#google_analytics: G-BLNL5JQW83
 
 # https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
 #bing_verify:
-
-# Contact form:
-# - static : pass through formspree.io to validate email sending
-# - disqus : replace contact form by disqus thread
-# - comment the line below if you want to stick with the default PHP contact form
-contact: static
-
-# If you use disqus you need disqus shortname
-# https://help.disqus.com/customer/portal/articles/466208
-#disqus_shortname: myshortname
-formspree_endpoint: maykbwzr
 
 # Color settings (hex-codes without the leading hash-tag)
 color:
@@ -66,20 +55,24 @@ social:
 
 # Postal address (add as many lines as necessary)
 address:
-  - line: Cologne, Jülich, & Düsseldorf
+  - line: Cologne | Jülich | Düsseldorf
   - line: Germany
 
 # Credits content
 credits: 'Modified <a href="https://github.com/jeromelachaud/freelancer-theme">Freelancer</a> <br> by <a href="http://startbootstrap.com">Start Bootstrap</a>'
 
 # Build settings
+# Plugin-free on purpose: GitHub Pages builds the site from the main branch with its built-in Jekyll.
 markdown: kramdown
 permalink: pretty
 
-#for posts
-defaults:
-  - scope:
-      path: ""
-      type: "posts"
-    values:
-      permalink: ""
+exclude:
+  - README.md
+  - LICENCE
+  - Gemfile
+  - Gemfile.lock
+
+# Software toolboxes (_software/): content of the software grid and modals on the main page, no separate pages
+collections:
+  software:
+    output: false
