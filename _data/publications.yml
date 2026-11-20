@@ -86,16 +86,6 @@
 -
     type: published
     title: >-
-        Adolescent maturation of cortical excitation-inhibition ratio based on individualized biophysical network modeling
-    authors: Saberi A, Wischnewski KJ, Jung K, Lotter LD, ..., Popovych OV, Eickhoff SB, Valk SL
-    year: 2025
-    journal: Science Advances
-    pdf_main: 2025_AdolEI.pdf
-    doi_publisher: 10.1126/sciadv.adr8164
-    doi_preprint: 10.1101/2024.06.18.599509
--
-    type: published
-    title: >-
         Beware 'persuasive communication devices' when writing and reading scientific articles
     authors: Corneille O, Havemann J, Henderson EL, Ijzerman H, Hussey I, Orban de Xivry J, Jussim L, Holmes NP, Pilacinski A, Beffara B, Carroll H, Outa NO, Lush P, Lotter LD
     year: 2023
@@ -106,6 +96,16 @@
     link_twitter: https://twitter.com/opatcorneille/status/1661766688998666240
 
 # Not shown on the main page (listed in the CV and on Google Scholar):
+# -
+#     type: published
+#     title: >-
+#         Adolescent maturation of cortical excitation-inhibition ratio based on individualized biophysical network modeling
+#     authors: Saberi A, Wischnewski KJ, Jung K, Lotter LD, ..., Popovych OV, Eickhoff SB, Valk SL
+#     year: 2025
+#     journal: Science Advances
+#     pdf_main: 2025_AdolEI.pdf
+#     doi_publisher: 10.1126/sciadv.adr8164
+#     doi_preprint: 10.1101/2024.06.18.599509
 # -
 #     type: preprint
 #     title: >-
